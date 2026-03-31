@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project 2 - test</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Carlito:ital,wght@0,400;0,700;1,400;1,700&family=Geist+Mono:wght@900&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+
+<marquee behavior="scroll" direction="right" scrollamount="15">hello world! ᕕ( ᐛ )ᕗ</marquee>
+
+<div id="nav">
+  <div class="nav-item">
+    <input type="radio" name="screen" id="screen1" checked>
+    <label for="screen1"></label>
+    <span>deskt00p</span>
+  </div>
+  <div class="nav-item">
+    <input type="radio" name="screen" id="screen2">
+    <label for="screen2"></label>
+    <span>twit00ch.tv</span>
+  </div>
+  <div class="nav-item">
+    <input type="radio" name="screen" id="screen3">
+    <label for="screen3"></label>
+    <span>n00tmail</span>
+  </div>
+<div class="nav-item">
+  <input type="radio" name="screen" id="screen4">
+  <label for="screen4"></label>
+  <span>illustrat00r</span>
+</div>
+</div>
+
+
+<div class="screen" id="view1">
+  <div id="image-panel">
+    <div id="panel-bar">
+      <span id="panel-dots">⬤ ⬤ ⬤</span>
+      <span id="panel-url">gallery://do-u-feel-lonely?</span>
+    </div>
+    <div id="panel-images"></div>
+  </div>
+
+  <div class="pixel-grid">
+<!-- row 1 -->
+    <input type="checkbox" id="box-r1c1" onclick="togglePopup(this, 'popup-3')">
+    <input type="checkbox" id="box-r1c2" onclick="toggleImage(this, 'clowes.jpeg')">
+    <span id="empty-r1c3"></span>
+    <span id="empty-r1c4"></span>
+    <span id="empty-r1c5"></span>
+    <input type="checkbox" id="box-r1c6" onclick="toggleSpotify(this, 'spotify-3')">
+    <input type="checkbox" id="box-r1c7" onclick="toggleImage(this, 'hido.webp')">
+    <!-- row 2 -->
+    <span id="empty-r2c1"></span>
+    <input type="checkbox" id="box-r2c2" onclick="toggleSpotify(this, 'spotify-1')">
+    <input type="checkbox" id="box-r2c3" onclick="toggleImage(this, 'waterhouse.jpg')">
+    <input type="checkbox" id="box-r2c4" onclick="togglePopup(this, 'popup-1')">
+    <input type="checkbox" id="box-r2c5" onclick="toggleImage(this, 'poem-1.jpg')">
+    <input type="checkbox" id="box-r2c6" onclick="toggleSpotify(this, 'spotify-4')">
+    <span id="empty-r2c7"></span>
+    <!-- row 3 -->
+    <input type="checkbox" id="box-r3c1" onclick="toggleImage(this, 'hydrant.png')">
+    <input type="checkbox" id="box-r3c2" onclick="togglePopup(this, 'popup-5')">
+    <span id="empty-r3c3"></span>
+    <input type="checkbox" id="box-r3c4" onclick="toggleImage(this, 'albright.jpg')">
+    <span id="empty-r3c5"></span>
+    <input type="checkbox" id="box-r3c6" onclick="toggleSpotify(this, 'spotify-2')">
+    <input type="checkbox" id="box-r3c7" onclick="toggleImage(this, 'left.png')">
+    <!-- row 4 -->
+    <input type="checkbox" id="box-r4c1" onclick="toggleImage(this, 'bike.jpg')">
+    <input type="checkbox" id="box-r4c2" onclick="togglePopup(this, 'popup-2')">
+    <input type="checkbox" id="box-r4c3" onclick="toggleImage(this, 'hang.jpg')">
+    <input type="checkbox" id="box-r4c4" onclick="toggleSpotify(this, 'spotify-5')">
+    <input type="checkbox" id="box-r4c5" onclick="toggleImage(this, 'hopper.jpg')">
+    <input type="checkbox" id="box-r4c6" onclick="togglePopup(this, 'popup-4')">
+    <input type="checkbox" id="box-r4c7" onclick="toggleImage(this, 'linus.gif')">
+    <!-- row 5 -->
+    <input type="checkbox" id="box-r5c1" onclick="toggleImage(this, 'shadowofadoubt.gif')">
+    <span id="empty-r5c2"></span>
+    <span id="empty-r5c3"></span>
+    <span id="empty-r5c4"></span>
+    <span id="empty-r5c5"></span>
+    <span id="empty-r5c6"></span>
+    <input type="checkbox" id="box-r5c7" onclick="toggleImage(this, 'wyeth.jpg')">
+    <!-- row 6 -->
+    <span id="empty-r6c1"></span>
+    <input type="checkbox" id="box-r6c2" onclick="toggleImage(this, 'seesaw.gif')">
+    <span id="empty-r6c3"></span>
+    <span id="empty-r6c4"></span>
+    <span id="empty-r6c5"></span>
+    <input type="checkbox" id="box-r6c6" onclick="toggleImage(this, 'phone.png')">
+    <span id="empty-r6c7"></span>
+  </div>
+</div>
+
+  <div class="spotify-panel" id="spotify-1" style="display:none;">
+    <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/6EOKwO6WaLal58MSsi6U4W?utm_source=generator" width="300" height="180" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+  </div>
+<div class="spotify-panel" id="spotify-2" style="display:none;">
+  <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/0bXcmXR5cotPsrFdWF1Rs9?utm_source=generator"
+    width="20%" height="352" frameBorder="0" allowfullscreen=""
+    allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+</div>
+  <div class="spotify-panel" id="spotify-3" style="display:none;">
+    <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/5SHpuW2qjkQtFRpE6P9Nks?utm_source=generator" width="300" height="100" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+  </div>
+  <div class="spotify-panel" id="spotify-4" style="display:none;">
+    <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/5GorCbAP4aL0EJ16frG2hd?utm_source=generator" width="350" height="100" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+  </div>
+  <div class="spotify-panel" id="spotify-5" style="display:none;">
+    <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/6wgcPPl1tPGrsmq9aQIS1a?utm_source=generator" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+  </div>
+
+  <div class="popup-box" id="popup-1">
+    i carry your heart with me<br>i carry it in my heart<br>i am never without it
+    <br><span class="popup-credit">— e.e. cummings</span>
+  </div>
+  <div class="popup-box" id="popup-2">
+    i have waited for you in the evening<br>
+    i have waited and you did not come<br>
+    now i wait for nothing
+    <br><span class="popup-credit">— Pablo Neruda</span>
+  </div>
+  <div class="popup-box" id="popup-3">
+    the loneliness that lives in me<br>
+    is a room i've learned to furnish<br>
+    with the things you left behind
+    <br><span class="popup-credit">— anonymous</span>
+  </div>
+  <div class="popup-box" id="popup-4">
+    i am so small i can barely be seen.<br>
+    how can this great love be inside me?
+    <br><span class="popup-credit">— Rumi</span>
+  </div>
+  <div class="popup-box" id="popup-5">
+    you left and i looked for you<br>
+    in everyone i met after you
+    <br><span class="popup-credit">— Warsan Shire</span>
+  </div>
+
+<div class="screen" id="view2"> 
+
+  <div id="stage"></div>
+
+  <div class="stream-format">
+    <img class="streamer" src="https://media1.tenor.com/m/ilqhR4NGihgAAAAC/mk-avii-mukund-avinash.gif">
+    <img class="game-stream" src="https://media1.tenor.com/m/T85k2SRnhgcAAAAd/stray-stray-game.gif">
+  </div>
+
+  <div id="input-bar">
+    <input id="input" type="text" placeholder="Type a message to interact…">
+    <button id="send">Send</button>
+  </div>
+</div>
+
+<div class="screen" id="view3">
+  <div id="mailbox">
+
+    <div id="mail-form">
+      <h2 id="mail-title">Try to Connect!</h2>
+      <input type="text" id="mail-name" placeholder="Name">
+      <input type="text" id="mail-location" placeholder="How are you?">
+      <textarea id="mail-message" placeholder="Message"></textarea>
+      <div id="mail-color-row">
+        <span>Pick a colour:</span>
+        <input type="color" id="mail-color" value="#111613">
+      </div>
+      <div id="mail-submit-row">
+        <input type="radio" id="mail-submit-radio" name="mail-submit">
+        <label for="mail-submit-radio" onclick="submitMessage()">submit</label>
+      </div>
+    </div>
+
+    <div id="mail-divider"></div>
+    <div id="mail-entries"></div>
+
+  </div>
+</div>
+
+<div class="screen" id="view4">
+  <div id="draw-grid"></div>
+  <button id="draw-reset" onclick="resetDraw()">Reset</button>
+</div>
+
+<script>
+
+window.addEventListener('load', () => {
+  document.getElementById('view1').style.display = 'block';
+  document.getElementById('view2').style.display = 'none';
+  document.getElementById('view3').style.display = 'none';
+  document.getElementById('view4').style.display = 'none';
+});
+
+document.getElementById('screen1').addEventListener('change', () => {
+  document.getElementById('view1').style.display = 'block';
+  document.getElementById('view2').style.display = 'none';
+  document.getElementById('view3').style.display = 'none';
+  document.getElementById('view4').style.display = 'none';
+});
+
+document.getElementById('screen2').addEventListener('change', () => {
+  document.getElementById('view1').style.display = 'none';
+  document.getElementById('view2').style.display = 'block';
+  document.getElementById('view3').style.display = 'none';
+  document.getElementById('view4').style.display = 'none';
+});
+
+document.getElementById('screen3').addEventListener('change', () => {
+  document.getElementById('view1').style.display = 'none';
+  document.getElementById('view2').style.display = 'none';
+  document.getElementById('view3').style.display = 'block';
+  document.getElementById('view4').style.display = 'none';
+});
+
+document.getElementById('screen4').addEventListener('change', () => {
+  document.getElementById('view1').style.display = 'none';
+  document.getElementById('view2').style.display = 'none';
+  document.getElementById('view3').style.display = 'none';
+  document.getElementById('view4').style.display = 'block';
+});
+
+function toggleImage(checkbox, src) {
+  const panel = document.getElementById('panel-images');
+  const imagePanel = document.getElementById('image-panel');
+  const existing = document.getElementById('img-' + checkbox.id);
+
+  if (checkbox.checked) {
+    const img = document.createElement('img');
+    img.id = 'img-' + checkbox.id;
+    img.src = src;
+    panel.insertBefore(img, panel.firstChild);
+  } else {
+    if (existing) existing.remove();
+  }
+
+  const hasImages = panel.querySelectorAll('img').length > 0;
+  imagePanel.style.display = hasImages ? 'flex' : 'none';
+}
+
+  const stage = document.getElementById('stage');
+  const input = document.getElementById('input');
+
+  function fireComment(text) {
+    if (!text.trim()) return;
+
+    const el = document.createElement('div');
+    el.className = 'danmaku';
+    el.textContent = text;
+
+    el.style.top = Math.random() * (stage.offsetHeight - 30) + 'px';
+    el.style.left = -el.scrollWidth + 'px';
+
+    const duration = 4 + Math.random() * 3;
+    el.style.setProperty('--travel', `${stage.offsetWidth + el.scrollWidth + 50}px`);
+    el.style.animationDuration = duration + 's';
+
+    stage.appendChild(el);
+    el.addEventListener('animationend', () => el.remove());
+  }
+
+  document.getElementById('send').addEventListener('click', () => {
+    fireComment(input.value);
+    input.value = '';
+  });
+
+  input.addEventListener('keydown', e => {
+    if (e.key === 'Enter') {
+      fireComment(input.value);
+      input.value = '';
+    }
+  });
+
+  window.addEventListener('load', () => {
+  try {
+    const saved = localStorage.getItem('mailbox-entries');
+    if (saved) JSON.parse(saved).forEach(entry => renderEntry(entry));
+  } catch(e) {}
+});
+
+function submitMessage() {
+  const name = document.getElementById('mail-name').value.trim();
+  const location = document.getElementById('mail-location').value.trim();
+  const message = document.getElementById('mail-message').value.trim();
+  const color = document.getElementById('mail-color').value;
+
+  if (!name || !message) return;
+
+  const entry = { name, location, message, color };
+  renderEntry(entry);
+
+  try {
+    const saved = JSON.parse(localStorage.getItem('mailbox-entries') || '[]');
+    saved.unshift(entry);
+    localStorage.setItem('mailbox-entries', JSON.stringify(saved));
+  } catch(e) {}
+
+  document.getElementById('mail-name').value = '';
+  document.getElementById('mail-location').value = '';
+  document.getElementById('mail-message').value = '';
+  document.getElementById('mail-submit-radio').checked = false;
+}
+
+function renderEntry(entry) {
+  const entries = document.getElementById('mail-entries');
+  const div = document.createElement('div');
+  div.className = 'mail-entry';
+  div.innerHTML = `
+    <div class="mail-entry-left">
+      <span class="mail-dot" style="background:${entry.color}"></span>
+      <div>
+        <div class="mail-entry-name">${entry.name}</div>
+        <div class="mail-entry-location">${entry.location || ''}</div>
+      </div>
+    </div>
+    <div class="mail-entry-message">${entry.message}</div>
+  `;
+  entries.insertBefore(div, entries.firstChild);
+}
+
+let isDrawing = false;
+
+const drawGrid = document.getElementById('draw-grid');
+for (let i = 0; i < 40 * 30; i++) {
+  const cb = document.createElement('input');
+  cb.type = 'checkbox';
+  cb.addEventListener('mouseenter', () => { if (isDrawing) cb.checked = true; });
+  cb.addEventListener('mousedown', () => { cb.checked = true; isDrawing = true; });
+  drawGrid.appendChild(cb);
+}
+
+document.addEventListener('mousedown', () => isDrawing = true);
+document.addEventListener('mouseup', () => isDrawing = false);
+
+function resetDraw() {
+  drawGrid.querySelectorAll('input').forEach(cb => cb.checked = false);
+}
+
+function toggleSpotify(checkbox, panelId) {
+  const panel = document.getElementById(panelId);
+  panel.style.display = checkbox.checked ? 'block' : 'none';
+}
+
+function togglePopup(checkbox, popupId) {
+  const popup = document.getElementById(popupId);
+  popup.style.display = checkbox.checked ? 'block' : 'none';
+}
+</script>
+
+</body>
+</html>
